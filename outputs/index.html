@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f8f8f5"><title>Frame — themed QR codes</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js" defer></script><script src="app.js" defer></script>
+</head>
+<body>
+<header class="topbar"><a class="brand" href="#" aria-label="Frame home"><span class="brand-mark">▦</span> frame<span class="brand-dot">.</span></a><span class="top-note"><span class="live-dot"></span> Free forever · No account needed</span></header>
+<main>
+<section class="hero"><div class="eyebrow"><span>✳</span> A little more you, in every scan</div><h1>Links look better<br>in a <span>Frame.</span></h1><p>Turn any link into a QR code with a frame that feels like you.<br>Pick a look, download, and share it anywhere.</p></section>
+<section class="workspace" aria-label="QR code creator">
+<div class="editor">
+<div class="step"><span class="step-num">01</span><div><h2>Your link</h2><p>Paste the page you want people to visit.</p></div></div>
+<form id="url-form" novalidate><label class="input-label" for="url-input">WEBSITE URL</label><div class="input-wrap"><span class="link-icon">↗</span><input id="url-input" type="text" inputmode="url" autocomplete="url" placeholder="https://yourwebsite.com" required><button id="clear-btn" class="clear-btn" type="button" aria-label="Clear link" hidden>×</button></div><div class="field-foot"><span id="url-error" class="error" role="alert"></span><span class="secure-note">↳ Links stay on your device</span></div><button class="generate-btn" type="submit">Make my QR <span>↗</span></button></form>
+<div class="divider"></div><div class="step step-theme"><span class="step-num">02</span><div><h2>Pick your frame</h2><p>Ten little worlds for your link.</p></div></div><div id="themes" class="themes" role="radiogroup" aria-label="Choose a theme"></div>
+</div>
+<aside class="preview-card"><div class="preview-head"><span>YOUR PREVIEW</span><span class="preview-status"><i></i> READY TO SCAN</span></div><div class="canvas-wrap"><canvas id="preview" width="800" height="800" aria-label="QR code preview"></canvas><div id="empty-state" class="empty-state"><div class="empty-icon">▦</div><span>Your QR will appear here</span><small>Enter a link to get started</small></div></div><div class="preview-caption"><span id="theme-caption">Pick a frame to make it yours</span><button id="download-btn" class="download-btn" disabled>Download PNG <span>↓</span></button></div><div class="preview-tip"><span>✦</span> The QR stays classic. The frame is all you.</div></aside>
+</section>
+<section class="bottom-note"><span class="spark">✳</span><div><strong>Made for the real world.</strong> Every frame keeps a clear scan zone, so your QR stays easy to read.</div></section>
+<footer><span>frame<span class="brand-dot">.</span></span><span>Made to be scanned. Made to be shared.</span><span>Free, always <b>♥</b></span></footer>
+<div id="qr-holder" aria-hidden="true"></div>
+</main>
+</body></html>
